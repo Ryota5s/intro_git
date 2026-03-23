@@ -3,3 +3,5 @@ Gitの練習をしていきます。
 
 17:32 2026/03/23(月)
 git status
+git diff
+
